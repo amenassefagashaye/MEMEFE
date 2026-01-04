@@ -1629,8 +1629,8 @@
             }
 
             connect() {
-                const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-                const wsUrl = `${protocol}//${window.location.host}/ws`;
+                // UPDATED: Use the secured WebSocket URL
+                const wsUrl = 'wss://ameng-gogs-memebe-40.deno.dev/';
                 
                 console.log('Connecting to WebSocket:', wsUrl);
                 this.ws = new WebSocket(wsUrl);
